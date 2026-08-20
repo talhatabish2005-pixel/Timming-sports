@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import { Link, NavLink } from 'react-router-dom';
 import { useCart } from '../context/CartContext';
-import logo from '../assets/logo.png';
 
 const navLinks = [
   { to: '/', label: 'Home' },
@@ -18,10 +17,12 @@ export default function Navbar() {
     <header className="sticky top-0 z-40 bg-navy-900/95 backdrop-blur border-b border-navy-800">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex h-16 items-center justify-between">
-          <Link to="/" className="flex items-center">
-            <span className="flex items-center rounded-lg bg-white px-2.5 py-1.5">
-              <img src={logo} alt="Timming Sports" className="h-9 w-auto" />
-            </span>
+          <Link
+            to="/"
+            className="flex items-center gap-2 rounded-full bg-lime-400 px-4 py-2 font-display font-extrabold tracking-tight text-navy-950 hover:bg-lime-300 transition-colors"
+          >
+            <span className="text-lg leading-none sm:text-xl">Timming</span>
+            <span className="hidden text-lg leading-none sm:inline sm:text-xl font-normal opacity-80">Sports</span>
           </Link>
 
           <nav className="hidden md:flex items-center gap-8">

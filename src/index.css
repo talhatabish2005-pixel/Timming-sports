@@ -106,3 +106,29 @@ body {
     transform: none;
   }
 }
+
+/* ── Category tiles ──────────────────────────────────────────────────── */
+
+.category-tile {
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease;
+}
+
+.category-tile:hover,
+.category-tile:focus-visible {
+  transform: translateY(-5px);
+  box-shadow: 0 22px 45px -18px rgba(207, 255, 61, 0.35);
+}
+
+.category-tile .category-sheen {
+  transition: opacity 0.4s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .category-tile {
+    transition: none;
+  }
+  .category-tile:hover,
+  .category-tile:focus-visible {
+    transform: none;
+  }
+}
